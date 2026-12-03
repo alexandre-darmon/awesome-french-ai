@@ -25,13 +25,13 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 
 ## Labs & Frontier Models
 
-- [Mistral AI](https://mistral.ai) — Paris-based frontier lab founded in 2023 by Arthur Mensch, Guillaume Lample, and Timothée Lacroix. Open-weight and proprietary models (Mistral Large/Medium/Small, Codestral, Pixtral, Voxtral, Mistral OCR), the Le Chat assistant, and the Vibe coding agent. Raised a €3B Series D at a €21B+ valuation in September 2026, led by Samsung. Europe's flagship AI lab.
-- [Hugging Face](https://huggingface.co) — The "GitHub of machine learning," co-founded by French entrepreneurs Clément Delangue, Julien Chaumond, and Thomas Wolf. Hosts 1M+ models; the central hub of open-source AI.
+- [Mistral AI](https://mistral.ai) — Paris-based frontier lab founded in 2023 by Arthur Mensch, Guillaume Lample, and Timothée Lacroix. Open-weight and proprietary models (Mistral Large 4 — a ~1T-parameter open-weight MoE released October 2026 — Medium/Small, Codestral, Pixtral, Voxtral, Mistral OCR), the Le Chat assistant, and the Vibe coding agent. Previewed Crashtral, a physics model for vehicle crash simulation, in December 2026 (open weights planned for January 2027). Raised a €3B Series D at a €21B+ valuation in September 2026, led by Samsung. Europe's flagship AI lab.
+- [Hugging Face](https://huggingface.co) — The "GitHub of machine learning," co-founded by French entrepreneurs Clément Delangue, Julien Chaumond, and Thomas Wolf. Hosts millions of models; the central hub of open-source AI. Nvidia agreed to acquire it for ~$12.9B in September 2026; closing expected in H1 2027, pending regulatory approval.
 - [AMI Labs](https://amilabs.xyz) — Advanced Machine Intelligence, founded late 2025 by Yann LeCun after leaving Meta. Builds JEPA-based world models that learn from real-world sensory data, not text. CEO: Alexandre LeBrun. Raised a $1.03B seed at a $3.5B pre-money valuation (March 2026) — the largest seed in European history. HQ Paris, with hubs in New York, Montreal, and Singapore.
-- [H Company](https://hcompany.ai) — Founded 2023 in Paris. Builds computer-use agents that operate software interfaces like a human (Runner H, Holo open-weight models, Holo Tab). Raised a $220M seed in 2024. CEO: Gautier Cloix (ex-Palantir France) since 2025.
-- [Kyutai](https://kyutai.org) — Non-profit open-science lab backed by Xavier Niel, Rodolphe Saadé, and Eric Schmidt (€300M). Released Moshi, the first real-time full-duplex speech dialogue model, and Hibiki for simultaneous speech translation.
+- [H Company](https://hcompany.ai) — Founded 2023 in Paris. Builds computer-use agents that operate software interfaces like a human (Runner H, Holo open-weight models up to Holo4, Holo Tab). Raised a $220M seed in 2024. CEO: Gautier Cloix (ex-Palantir France) since 2025.
+- [Kyutai](https://kyutai.org) — Non-profit open-science lab backed by Xavier Niel, Rodolphe Saadé, and Eric Schmidt (€300M). Released Moshi, the first real-time full-duplex speech dialogue model, and Hibiki for simultaneous speech translation. 2026 releases include Pocket TTS (100M-parameter text-to-speech running in real time on CPU), Hibiki-Zero, and REKI (open-weight vision-language-action model for robotics).
 - [Gradium](https://gradium.ai) — Kyutai spin-off founded in 2025 by Neil Zeghidour, Laurent Mazaré, Alexandre Défossez, and Olivier Teboul. Real-time, ultra-low-latency audio language models (speech-to-text, text-to-speech, voice cloning); a French alternative to ElevenLabs. Seed extended past $100M in 2026, with Nvidia joining.
-- [Genesis AI](https://genesis.ai) — Physical AI lab founded in late 2024 by Zhou Xian and Théophile Gervet (ex-Mistral), with offices in Paris and Silicon Valley. Builds a universal robotics foundation model (GENE-26.5) trained on simulation and human-hand data. $105M seed co-led by Eclipse and Khosla Ventures.
+- [Genesis AI](https://genesis.ai) — Physical AI lab founded in 2024 by Zhou Xian and Théophile Gervet (ex-Mistral), with offices in Paris and Silicon Valley. Builds a universal robotics foundation model (GENE-26.5) trained on simulation and human-hand data, and the Eno general-purpose robot. $500M Series A at a $3.5B valuation (November 2026), co-led by Premji Invest, Khosla Ventures, and Eclipse.
 - [Bioptimus](https://www.bioptimus.com) — Paris lab building foundation models for biology: H-Optimus (pathology) and M-Optimus, a multimodal "world model" combining pathology, spatial transcriptomics, and genomics. $76M raised.
 - [LightOn](https://lighton.ai) — Founded 2016. Enterprise on-prem generative AI (Paradigm platform). First European GenAI company to IPO (Euronext Growth Paris: ALTAI, 2024).
 - [Pleias](https://pleias.fr) — French-German lab training fully open LLMs for document processing. Coordinated Common Corpus, the largest fully open multilingual pretraining dataset (~2T tokens).
@@ -41,7 +41,7 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 - [Mistral models](https://huggingface.co/mistralai) — Open-weight family (Mistral 7B, Mixtral, Codestral, Pixtral) under permissive licenses. Among the most downloaded open LLMs worldwide.
 - [Moshi](https://github.com/kyutai-labs/moshi) — Kyutai's speech-text foundation model and full-duplex dialogue framework, with the Mimi streaming neural audio codec. Apache / CC-BY.
 - [Hibiki](https://github.com/kyutai-labs/hibiki) — Kyutai's model for simultaneous, on-device speech-to-speech translation.
-- [Holo](https://huggingface.co/Hcompany) — H Company's open-weight computer-use models (Holo1, Holo1.5, Holo2) for agents that navigate GUIs.
+- [Holo](https://huggingface.co/Hcompany) — H Company's open-weight computer-use models (Holo1, Holo1.5, Holo2, Holo4) for agents that navigate GUIs. Holo4 (September 2026) ships as a 27B dense and a 35B-A3B MoE model; licenses differ by size.
 - [H-Optimus](https://huggingface.co/bioptimus) — Bioptimus's 1.1B-parameter pathology foundation models, used by a majority of the top 20 pharma companies.
 - [scikit-learn](https://scikit-learn.org) — The reference Python machine learning library, born at Inria and still largely maintained from France.
 - [CamemBERT](https://camembert-model.fr) — The reference French language model (RoBERTa-based), from Inria's ALMAnaCH team. 4M+ downloads/month; CamemBERT 2.0 released to address concept drift.
@@ -57,6 +57,7 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 - [Adaptive ML](https://www.adaptive-ml.com) — Founded 2023 by the team behind the Falcon open LLMs (ex-LightOn, Hugging Face). Reinforcement-learning platform to tune and operate open models for enterprise use. Paris and New York.
 - [Linkup](https://www.linkup.so) — Founded 2024. Web search API built for LLMs and AI agents, with licensed publisher content. $10M seed led by Gradient (2026).
 - [Giskard](https://www.giskard.ai) — Founded 2021. Testing, red-teaming, and evaluation platform for LLM agents; created the Phare benchmark with Google DeepMind as research partner.
+- [Remanence](https://remanencelabs.ai) — Founded 2026 by former H Company researchers who led post-training of the Holo models. Turns AI agent execution traces into reinforcement-learning environments to post-train open-weight models that customers own. $30M seed co-led by EQT Ventures and FirstMark (2026).
 - [Photoroom](https://photoroom.com) — Founded 2019 (Y Combinator). GenAI image editing for e-commerce; profitable, with tens of millions of users.
 
 ### Health & Life Sciences
@@ -66,6 +67,7 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 - [Gleamer](https://www.gleamer.ai) — Founded 2017. AI copilot for radiology (bone trauma, chest, oncology CT), FDA-cleared and CE-marked.
 - [Aqemia](https://www.aqemia.com) — Drug discovery combining generative AI with physics-based modeling; partnerships with Sanofi and Servier.
 - [Iktos](https://iktos.ai) — Generative AI and robotic synthesis platform for medicinal chemistry and drug design.
+- [Orakl Oncology](https://www.orakl-oncology.com) — Founded 2023 as a Gustave Roussy spin-out (Villejuif). Combines patient-derived tumour organoids with AI to build "virtual patients" that predict cancer drug and clinical-trial response. $34M Series A co-led by Norrsken VC and Singular (2026).
 
 ### Vertical AI
 
@@ -81,6 +83,7 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 - [École Polytechnique](https://www.polytechnique.edu) — Trained the founders of Mistral and Hugging Face, among many other AI leaders.
 - [ENS (École Normale Supérieure)](https://www.ens.psl.eu) — Core training ground for French ML researchers.
 - [PRAIRIE / PR[AI]RIE-PSAI](https://prairie-institute.fr) — Interdisciplinary AI research institute clustering top Paris-area labs.
+- [European Future AI Initiative (EFAI)](https://www.elysee.fr/en/emmanuel-macron/2026/12/02/europe-launches-efai-a-landmark-public-private-venture-to-pioneer-sovereign-ai-research) — Non-profit open AI research lab launched in Paris in December 2026 by seven European countries and the European Commission, with an initial €800M over five years from private partners including AMD and Schwarz Digits. Operations expected to start in 2027.
 
 ## Infrastructure & Compute
 
