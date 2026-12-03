@@ -89,6 +89,7 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 
 - [Scaleway](https://www.scaleway.com/en/ai-supercomputers/) — French cloud provider offering GPU clusters and AI supercomputing (Jeremie / Nvidia H100).
 - [OVHcloud](https://www.ovhcloud.com) — European sovereign cloud with managed AI and GPU instances.
+- [MountAIn](https://www.mountainedge.ai) — Founded 2025 near Grenoble. Edge-AI compiler and middleware (MountainCore) that deploys computer-vision models on sub-$10 microcontrollers; partners include Alif Semiconductor and Teledyne e2v. €7.3M seed from 360 Capital, Supernova Invest, and Crédit Agricole Alpes Développement (2026).
 
 ## Investors
 
