@@ -21,11 +21,13 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 - [Investors](#investors)
 - [Communities & Events](#communities--events)
 - [People to Follow](#people-to-follow)
+  - [Founders & Executives](#founders--executives)
+  - [Researchers](#researchers)
 - [Contributing](#contributing)
 
 ## Labs & Frontier Models
 
-- [Mistral AI](https://mistral.ai) — Paris-based frontier lab founded in 2023 by Arthur Mensch, Guillaume Lample, and Timothée Lacroix. Open-weight and proprietary models (Mistral Large 4 — a ~1T-parameter open-weight MoE released October 2026 — Medium/Small, Codestral, Pixtral, Voxtral, Mistral OCR), the Le Chat assistant, and the Vibe coding agent. Previewed Crashtral, a physics model for vehicle crash simulation, in December 2026 (open weights planned for January 2027). Raised a €3B Series D at a €21B+ valuation in September 2026, led by Samsung. Europe's flagship AI lab.
+- [Mistral AI](https://mistral.ai) — Paris-based frontier lab founded in 2023 by Arthur Mensch, Guillaume Lample, and Timothée Lacroix. Open-weight and proprietary models (Mistral Large 4, a ~1T-parameter open-weight MoE released October 2026; Medium/Small; Codestral; Pixtral; Voxtral; Mistral OCR), the Le Chat assistant, and the Vibe coding agent. Previewed Crashtral, a physics model for vehicle crash simulation, in December 2026 (open weights planned for January 2027). Raised a €3B Series D at a €21B+ valuation in September 2026, led by Samsung. Europe's flagship AI lab.
 - [Hugging Face](https://huggingface.co) — The "GitHub of machine learning," co-founded by French entrepreneurs Clément Delangue, Julien Chaumond, and Thomas Wolf. Hosts millions of models; the central hub of open-source AI. Nvidia agreed to acquire it for ~$12.9B in September 2026; closing expected in H1 2027, pending regulatory approval.
 - [AMI Labs](https://amilabs.xyz) — Advanced Machine Intelligence, founded late 2025 by Yann LeCun after leaving Meta. Builds JEPA-based world models that learn from real-world sensory data, not text. CEO: Alexandre LeBrun. Raised a $1.03B seed at a $3.5B pre-money valuation (March 2026) — the largest seed in European history. HQ Paris, with hubs in New York, Montreal, and Singapore.
 - [H Company](https://hcompany.ai) — Founded 2023 in Paris. Builds computer-use agents that operate software interfaces like a human (Runner H, Holo open-weight models up to Holo4, Holo Tab). Raised a $220M seed in 2024. CEO: Gautier Cloix (ex-Palantir France) since 2025.
@@ -39,7 +41,7 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 
 ## Open-Source Models & Libraries
 
-- [Mistral models](https://huggingface.co/mistralai) — Open-weight family (Mistral 7B, Mixtral, Codestral, Pixtral) under permissive licenses. Among the most downloaded open LLMs worldwide.
+- [Mistral models](https://huggingface.co/mistralai) — Open-weight family (Mistral 7B, Mixtral, Pixtral, Mistral Large 4, and others), mostly under Apache 2.0, with some models under Mistral's research or non-production licenses. Among the most downloaded open LLMs worldwide.
 - [Moshi](https://github.com/kyutai-labs/moshi) — Kyutai's speech-text foundation model and full-duplex dialogue framework, with the Mimi streaming neural audio codec. Apache / CC-BY.
 - [Hibiki](https://github.com/kyutai-labs/hibiki) — Kyutai's model for simultaneous, on-device speech-to-speech translation.
 - [Holo](https://huggingface.co/Hcompany) — H Company's open-weight computer-use models (Holo1, Holo1.5, Holo2, Holo4) for agents that navigate GUIs. Holo4 (September 2026) ships as a 27B dense and a 35B-A3B MoE model; licenses differ by size.
@@ -49,7 +51,7 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 - [PyLate](https://github.com/lightonai/pylate) — LightOn's library for training and serving ColBERT / late-interaction retrieval models, built on Sentence Transformers.
 - [Giskard](https://github.com/Giskard-AI/giskard-oss) — Open-source library for testing and red-teaming LLMs, RAG systems, and agents (hallucinations, prompt injection, bias). Apache 2.0.
 - [Common Corpus](https://huggingface.co/datasets/PleIAs/common_corpus) — Pleias's 2T+ token fully open, permissively licensed multilingual dataset for LLM pretraining.
-- [ZML](https://github.com/zml/zml) — Paris-built open-source (Apache 2.0) inference stack on Zig, MLIR, and OpenXLA that runs LLMs on NVIDIA, AMD, TPU, Trainium, and other accelerators from one codebase. The company raised ~$20M pre-seed + seed (2026).
+- [ZML](https://github.com/zml/zml) — Paris-built open-source (Apache 2.0) inference stack on Zig, MLIR, and OpenXLA that runs LLMs on Nvidia, AMD, TPU, Trainium, and other accelerators from one codebase. The company raised ~$20M pre-seed + seed (2026).
 - [pyannote.audio](https://github.com/pyannote/pyannote-audio) — The leading open-source speaker-diarization toolkit (45M+ monthly downloads in 2025), created by Hervé Bredin and now developed by pyannoteAI, which also releases the open Community-1 model. pyannoteAI raised an €8.1M seed led by Crane Venture Partners and Serena (2025).
 - [ColPali & ViDoRe](https://huggingface.co/vidore) — ILLUIN Technology's open vision-language document retriever (ColPali) and the ViDoRe visual-document-retrieval benchmark. ICLR 2025 paper; a reference approach for OCR-free multimodal RAG.
 
@@ -104,14 +106,14 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 
 - [Inria](https://www.inria.fr) — National institute for research in computer science. Birthplace of scikit-learn; its ALMAnaCH team produced CamemBERT and major French NLP resources.
 - [CNRS](https://www.cnrs.fr) — National scientific research center; deep involvement in AI and ML research across labs.
-- [École Polytechnique](https://www.polytechnique.edu) — Trained the founders of Mistral and Hugging Face, among many other AI leaders.
+- [École Polytechnique](https://www.polytechnique.edu) — Alma mater of several Mistral AI and Hugging Face co-founders, among many other AI leaders.
 - [ENS (École Normale Supérieure)](https://www.ens.psl.eu) — Core training ground for French ML researchers.
 - [PRAIRIE / PR[AI]RIE-PSAI](https://prairie-institute.fr) — Interdisciplinary AI research institute clustering top Paris-area labs.
 - [European Future AI Initiative (EFAI)](https://www.elysee.fr/en/emmanuel-macron/2026/12/02/europe-launches-efai-a-landmark-public-private-venture-to-pioneer-sovereign-ai-research) — Non-profit open AI research lab launched in Paris in December 2026 by seven European countries and the European Commission, with an initial €800M over five years from private partners including AMD and Schwarz Digits. Operations expected to start in 2027.
 
 ## Infrastructure & Compute
 
-- [Scaleway](https://www.scaleway.com/en/ai-supercomputers/) — French cloud provider offering GPU clusters and AI supercomputing (Jeremie / Nvidia H100).
+- [Scaleway](https://www.scaleway.com/en/ai-supercomputers/) — French cloud provider offering GPU clusters and AI supercomputing (Nvidia H100 clusters).
 - [OVHcloud](https://www.ovhcloud.com) — European sovereign cloud with managed AI and GPU instances.
 - [MountAIn](https://www.mountainedge.ai) — Founded 2025 near Grenoble. Edge-AI compiler and middleware (MountainCore) that deploys computer-vision models on sub-$10 microcontrollers; partners include Alif Semiconductor and Teledyne e2v. €7.3M seed from 360 Capital, Supernova Invest, and Crédit Agricole Alpes Développement (2026).
 - [GENCI](https://www.genci.fr) — National agency for public HPC/AI compute: runs the Jean Zay AI supercomputer (hosted at CNRS/IDRIS, used to train BLOOM and Lucie) and coordinates the EuroHPC AI Factory France.
@@ -121,7 +123,7 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 
 ## Investors
 
-- [Bpifrance](https://www.bpifrance.fr) — Public investment bank; committed up to €10B to the French AI ecosystem by 2029. Shareholder in Mistral, H, Genesis AI, Animaj, and others.
+- [Bpifrance](https://www.bpifrance.fr) — Public investment bank; committed up to €10B to the French AI ecosystem by 2029. Shareholder in Mistral, H Company, Genesis AI, Animaj, and others.
 - [Cathay Innovation](https://www.cathayinnovation.com) — Paris-headquartered global VC; co-led AMI Labs' seed and led Bioptimus's latest round.
 - [Eurazeo](https://www.eurazeo.com) — Paris-based investment firm; co-led Gradium's seed and backed Aqemia.
 - [Elaia](https://www.elaia.com) — Deep-tech VC, early backer of European AI startups (Giskard, Gleamer, Aqemia, Linkup).
@@ -154,7 +156,7 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 - [Théophile Gervet](https://fr.linkedin.com/in/theophile-gervet) — Co-founder & President, Genesis AI. Former research scientist at Mistral AI.
 - [Jean-Philippe Vert](https://jpvert.github.io) — Co-founder & CEO, Bioptimus. Former Chief R&D Officer at Owkin and Google Brain researcher.
 - [Anastasia Stasenko](https://fr.linkedin.com/in/anastasia-stasenko) — Co-founder & CEO, Pleias. Builds open small language models trained on openly licensed data.
-- [Julien Launay](https://www.linkedin.com/in/julienlaunay/) — Co-founder & CEO, Adaptive ML (acquired by Datadog in June 2026). Previously led work on the Falcon open LLMs.
+- [Julien Launay](https://www.linkedin.com/in/julienlaunay/) — Co-founder and former CEO, Adaptive ML (acquired by Datadog in June 2026). Previously led work on the Falcon open LLMs.
 - [Pierre-Louis Cedoz](https://fr.linkedin.com/in/pierre-louis-cedoz-3b317ba7) — Co-founder & CEO, Remanence. Founding researcher and former CTO at H Company; previously worked on Gemini post-training at Google DeepMind.
 - [Stanislas Polu](https://x.com/spolu) — Co-founder & CTO, Dust. Ex-OpenAI.
 - [Matthieu Rouif](https://www.crunchbase.com/person/matthieu-rouif) — Co-founder & CEO, Photoroom. Ex-GoPro.
@@ -168,7 +170,7 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 
 - [Yann LeCun](https://x.com/ylecun) — Deep learning pioneer and Turing Award laureate; executive chairman of AMI Labs and NYU professor. Former Chief AI Scientist at Meta.
 - [Joëlle Barral](https://www.linkedin.com/in/joellebarral) — Senior Director of Research & Engineering, Google DeepMind (Paris). Member of the UN Independent International Scientific Panel on AI (2026).
-- [Patrick Pérez](https://ptrckprz.github.io/) — Research Director, Google DeepMind (Paris). Co-founding CEO of Kyutai; ex-Valeo.ai, Inria, Microsoft Research.
+- [Patrick Pérez](https://ptrckprz.github.io/) — Research director, Google DeepMind (Paris). Co-founding CEO of Kyutai; ex-Valeo.ai, Inria, Microsoft Research.
 - [Hervé Jégou](https://x.com/hjegou) — Researcher at Meta FAIR (Paris) and Kyutai co-founder. Created the Faiss library; co-author of DINOv2/DINOv3.
 - [Francis Bach](https://www.di.ens.fr/~fbach) — Research director, Inria; head of the SIERRA machine learning team at ENS. Leading theorist in optimization and learning theory.
 - [Cordelia Schmid](https://cordeliaschmid.github.io) — Research director, Inria (Grenoble), and researcher at Google. Computer vision pioneer.
