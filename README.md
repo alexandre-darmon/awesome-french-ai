@@ -54,7 +54,7 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 ### Enterprise AI & Developer Tools
 
 - [Dust](https://dust.tt) — Founded 2022. Platform to build and govern enterprise AI agents connected to internal data and multiple LLMs.
-- [Adaptive ML](https://www.adaptive-ml.com) — Founded 2023 by the team behind the Falcon open LLMs (ex-LightOn, Hugging Face). Reinforcement-learning platform to tune and operate open models for enterprise use. Paris and New York.
+- [Adaptive ML](https://www.adaptive-ml.com) — Founded 2023 by the team behind the Falcon open LLMs (ex-LightOn, Hugging Face). Reinforcement-learning platform to tune and operate open models for enterprise use. Paris and New York. Acquired by Datadog in June 2026; now part of Datadog AI Research.
 - [Linkup](https://www.linkup.so) — Founded 2024. Web search API built for LLMs and AI agents, with licensed publisher content. $10M seed led by Gradient (2026).
 - [Giskard](https://www.giskard.ai) — Founded 2021. Testing, red-teaming, and evaluation platform for LLM agents; created the Phare benchmark with Google DeepMind as research partner.
 - [Remanence](https://remanencelabs.ai) — Founded 2026 by former H Company researchers who led post-training of the Holo models. Turns AI agent execution traces into reinforcement-learning environments to post-train open-weight models that customers own. $30M seed co-led by EQT Ventures and FirstMark (2026).
@@ -112,26 +112,47 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 
 ### Founders & Executives
 
-- [Arthur Mensch](https://www.linkedin.com/in/arthur-mensch/) — Co-founder & CEO, Mistral AI. Ex-DeepMind.
+- [Arthur Mensch](https://www.linkedin.com/in/arthur-mensch/) — Co-founder & CEO, Mistral AI. Ex-Google DeepMind.
 - [Guillaume Lample](https://x.com/GuillaumeLample) — Co-founder & Chief Scientist, Mistral AI. Ex-Meta (LLaMA).
-- [Timothée Lacroix](https://mistral.ai) — Co-founder & CTO, Mistral AI. Ex-Meta (LLaMA).
+- [Timothée Lacroix](https://mistral.ai/about) — Co-founder & CTO, Mistral AI. Ex-Meta (LLaMA).
 - [Clément Delangue](https://x.com/ClementDelangue) — Co-founder & CEO, Hugging Face.
-- [Thomas Wolf](https://x.com/Thom_Wolf) — Co-founder & Chief Science Officer, Hugging Face.
-- [Alexandre LeBrun](https://x.com/lxbrun) — CEO, AMI Labs; founder and chairman of Nabla. Ex-Meta FAIR.
-- [Gautier Cloix](https://hcompany.ai/team) — CEO, H Company. Founded and led Palantir's French office.
+- [Julien Chaumond](https://huggingface.co/julien-c) — Co-founder & CTO, Hugging Face.
+- [Thomas Wolf](https://x.com/Thom_Wolf) — Co-founder & Chief Science Officer, Hugging Face. Leads open science and the LeRobot open-source robotics effort.
+- [Alexandre LeBrun](https://x.com/lxbrun) — CEO, AMI Labs; co-founder and chairman of Nabla. Founded Wit.ai (acquired by Facebook), ex-Meta FAIR.
+- [Gautier Cloix](https://fr.linkedin.com/in/gautier-cloix) — CEO, H Company (since June 2025). Founded and led Palantir's French office.
 - [Neil Zeghidour](https://gradium.ai) — Co-founder & CEO, Gradium; Kyutai co-founder. Ex-Google DeepMind, co-author of SoundStream.
-- [Julien Launay](https://www.linkedin.com/in/julienlaunay/) — Co-founder & CEO, Adaptive ML. Previously led work on the Falcon open LLMs.
-- [Théophile Gervet](https://genesis.ai) — Co-founder, Genesis AI. Former research scientist at Mistral AI.
-- [Stanislas Polu](https://x.com/spolu) — Co-founder, Dust. Ex-OpenAI.
-- [Thomas Clozel](https://www.owkin.com) — Co-founder & CEO, Owkin.
+- [Alexandre Défossez](https://github.com/adefossez) — Co-founder & Chief Scientist, Gradium; Kyutai co-founder. Ex-Meta FAIR; author of Demucs and first author of EnCodec.
+- [Zhou Xian](https://huggingface.co/zhouxian) — Co-founder & CEO, Genesis AI. CMU robotics PhD; lead of the open-source Genesis physics engine.
+- [Théophile Gervet](https://fr.linkedin.com/in/theophile-gervet) — Co-founder & President, Genesis AI. Former research scientist at Mistral AI.
+- [Jean-Philippe Vert](https://jpvert.github.io) — Co-founder & CEO, Bioptimus. Former Chief R&D Officer at Owkin and Google Brain researcher.
+- [Anastasia Stasenko](https://fr.linkedin.com/in/anastasia-stasenko) — Co-founder & CEO, Pleias. Builds open small language models trained on openly licensed data.
+- [Julien Launay](https://www.linkedin.com/in/julienlaunay/) — Co-founder & CEO, Adaptive ML (acquired by Datadog in June 2026). Previously led work on the Falcon open LLMs.
+- [Pierre-Louis Cedoz](https://fr.linkedin.com/in/pierre-louis-cedoz-3b317ba7) — Co-founder & CEO, Remanence. Founding researcher and former CTO at H Company; previously worked on Gemini post-training at Google DeepMind.
+- [Stanislas Polu](https://x.com/spolu) — Co-founder & CTO, Dust. Ex-OpenAI.
+- [Matthieu Rouif](https://www.crunchbase.com/person/matthieu-rouif) — Co-founder & CEO, Photoroom. Ex-GoPro.
+- [Jean-Charles Samuelian-Werve](https://alan.com/en/about/leadership-team) — Co-founder & CEO, Alan; non-operating co-founder and board member, Mistral AI.
+- [Thomas Clozel](https://www.owkin.com) — Co-founder & CEO, Owkin. Former clinical hematologist.
+- [Fanny Jaulin](https://convention.bio.org/speakers/fanny-jaulin) — Co-founder & CEO, Orakl Oncology. Inserm research director at Gustave Roussy; pairs tumour organoids with AI.
 - [Sixte de Vauplane](https://www.animaj.com/about-us) — Co-founder & CEO, Animaj.
+- [Hadrien Canter](https://press.airstreet.com/p/hadrien-canter-alta-ares) — Co-founder & CEO, Alta Ares. AI-guided air-defence interceptors.
 
 ### Researchers
 
-- [Yann LeCun](https://x.com/ylecun) — Deep learning pioneer and Turing Award laureate; executive chairman of AMI Labs and NYU professor.
-- [Patrick Pérez](https://ptrckprz.github.io/) — CEO, Kyutai. Ex-Valeo.ai, Inria, Microsoft Research.
-- [Hervé Jégou](https://kyutai.org) — Co-founder, Kyutai. Former research director at Meta FAIR.
-- [Gaël Varoquaux](https://gael-varoquaux.info) — Inria research director; co-founder of scikit-learn.
+- [Yann LeCun](https://x.com/ylecun) — Deep learning pioneer and Turing Award laureate; executive chairman of AMI Labs and NYU professor. Former Chief AI Scientist at Meta.
+- [Joëlle Barral](https://www.linkedin.com/in/joellebarral) — Senior Director of Research & Engineering, Google DeepMind (Paris). Member of the UN Independent International Scientific Panel on AI (2026).
+- [Patrick Pérez](https://ptrckprz.github.io/) — Research Director, Google DeepMind (Paris). Co-founding CEO of Kyutai; ex-Valeo.ai, Inria, Microsoft Research.
+- [Hervé Jégou](https://x.com/hjegou) — Researcher at Meta FAIR (Paris) and Kyutai co-founder. Created the Faiss library; co-author of DINOv2/DINOv3.
+- [Francis Bach](https://www.di.ens.fr/~fbach) — Research director, Inria; head of the SIERRA machine learning team at ENS. Leading theorist in optimization and learning theory.
+- [Cordelia Schmid](https://cordeliaschmid.github.io) — Research director, Inria (Grenoble), and researcher at Google. Computer vision pioneer.
+- [Stéphane Mallat](https://www.college-de-france.fr/fr/chaire/stephane-mallat-sciences-des-donnees-chaire-statutaire/biography) — Professor, Collège de France (Data Science chair). Wavelet pioneer working on the mathematics of deep learning; 2025 CNRS gold medal.
+- [Gabriel Peyré](https://en.wikipedia.org/wiki/Gabriel_Peyr%C3%A9) — CNRS research director and professor, ENS-PSL. Optimal transport for machine learning.
+- [Jean Ponce](https://www.di.ens.fr/~ponce) — Professor, ENS-PSL, and Global Distinguished Professor, NYU. Computer vision pioneer; co-founder of the PRAIRIE AI institute.
+- [Julien Mairal](https://thoth.inrialpes.fr/people/mairal) — Senior researcher, Inria Grenoble; head of the Thoth team. Optimization and sparse coding.
+- [Benoît Sagot](https://www.college-de-france.fr/fr/chaire/benoit-sagot-informatique-et-sciences-numeriques-chaire-annuelle/biography) — Research director, Inria; head of the ALMAnaCH NLP team. Co-creator of CamemBERT.
+- [Gaël Varoquaux](https://gael-varoquaux.info) — Inria research director; co-founder of scikit-learn and Chief Science Officer of Probabl.
+- [Claire Monteleoni](https://project.inria.fr/arches/people/) — Research director, Inria Paris; co-leads the ARCHES team. Climate informatics pioneer; Choose France Chair in AI.
+- [Jean-Rémi King](https://kingjr.github.io) — CNRS researcher (ENS-PSL) on secondment to Meta FAIR Paris, where he leads the Brain & AI team. Decoding language from non-invasive brain recordings.
+- [Emmanuel Dupoux](https://cognition.ens.fr/en/member/630/emmanuel-dupoux) — Professor, EHESS/ENS, and researcher at Meta FAIR. Speech and language learning inspired by infant development.
 - [Pierre-Carl Langlais](https://vintagedata.org/) — Co-founder & CTO, Pleias; open-data and synthetic-pretraining researcher.
 
 ## Contributing
