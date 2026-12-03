@@ -155,6 +155,7 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 - [Théophile Gervet](https://fr.linkedin.com/in/theophile-gervet) — Co-founder & President, Genesis AI. Former research scientist at Mistral AI.
 - [Jean-Philippe Vert](https://jpvert.github.io) — Co-founder & CEO, Bioptimus. Former Chief R&D Officer at Owkin and Google Brain researcher.
 - [Anastasia Stasenko](https://fr.linkedin.com/in/anastasia-stasenko) — Co-founder & CEO, Pleias. Builds open small language models trained on openly licensed data.
+- [Pierre-Carl Langlais](https://vintagedata.org/) — Co-founder & CTO, Pleias; open-data and synthetic-pretraining researcher.
 - [Julien Launay](https://www.linkedin.com/in/julienlaunay/) — Co-founder and former CEO, Adaptive ML (acquired by Datadog in June 2026). Previously led work on the Falcon open LLMs.
 - [Pierre-Louis Cedoz](https://fr.linkedin.com/in/pierre-louis-cedoz-3b317ba7) — Co-founder & CEO, Remanence. Founding researcher and former CTO at H Company; previously worked on Gemini post-training at Google DeepMind.
 - [Stanislas Polu](https://x.com/spolu) — Co-founder & CTO, Dust. Ex-OpenAI.
@@ -182,7 +183,6 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 - [Claire Monteleoni](https://project.inria.fr/arches/people/) — Research director, Inria Paris; co-leads the ARCHES team. Climate informatics pioneer; Choose France Chair in AI.
 - [Jean-Rémi King](https://kingjr.github.io) — CNRS researcher (ENS-PSL) on secondment to Meta FAIR Paris, where he leads the Brain & AI team. Decoding language from non-invasive brain recordings.
 - [Emmanuel Dupoux](https://cognition.ens.fr/en/member/630/emmanuel-dupoux) — Professor, EHESS/ENS, and researcher at Meta FAIR. Speech and language learning inspired by infant development.
-- [Pierre-Carl Langlais](https://vintagedata.org/) — Co-founder & CTO, Pleias; open-data and synthetic-pretraining researcher.
 
 ## Contributing
 
