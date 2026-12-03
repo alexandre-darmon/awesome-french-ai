@@ -30,7 +30,7 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 - [AMI Labs](https://amilabs.xyz) — Advanced Machine Intelligence, founded late 2025 by Yann LeCun after leaving Meta. Builds JEPA-based world models that learn from real-world sensory data, not text. CEO: Alexandre LeBrun. Raised a $1.03B seed at a $3.5B pre-money valuation (March 2026) — the largest seed in European history. HQ Paris, with hubs in New York, Montreal, and Singapore.
 - [H Company](https://hcompany.ai) — Founded 2023 in Paris. Builds computer-use agents that operate software interfaces like a human (Runner H, Holo open-weight models, Holo Tab). Raised a $220M seed in 2024. CEO: Gautier Cloix (ex-Palantir France) since 2025.
 - [Kyutai](https://kyutai.org) — Non-profit open-science lab backed by Xavier Niel, Rodolphe Saadé, and Eric Schmidt (€300M). Released Moshi, the first real-time full-duplex speech dialogue model, and Hibiki for simultaneous speech translation.
-- [Gradium](https://gradium.ai) — Kyutai spin-off founded in 2025 by Neil Zeghidour, Laurent Mazaré, Alexandre Défossez, and Olivier Teboul. Real-time, ultra-low-latency audio language models (speech-to-text, text-to-speech, voice cloning). Seed extended past $100M in 2026, with Nvidia joining.
+- [Gradium](https://gradium.ai) — Kyutai spin-off founded in 2025 by Neil Zeghidour, Laurent Mazaré, Alexandre Défossez, and Olivier Teboul. Real-time, ultra-low-latency audio language models (speech-to-text, text-to-speech, voice cloning); a French alternative to ElevenLabs. Seed extended past $100M in 2026, with Nvidia joining.
 - [Genesis AI](https://genesis.ai) — Physical AI lab founded in late 2024 by Zhou Xian and Théophile Gervet (ex-Mistral), with offices in Paris and Silicon Valley. Builds a universal robotics foundation model (GENE-26.5) trained on simulation and human-hand data. $105M seed co-led by Eclipse and Khosla Ventures.
 - [Bioptimus](https://www.bioptimus.com) — Paris lab building foundation models for biology: H-Optimus (pathology) and M-Optimus, a multimodal "world model" combining pathology, spatial transcriptomics, and genomics. $76M raised.
 - [LightOn](https://lighton.ai) — Founded 2016. Enterprise on-prem generative AI (Paradigm platform). First European GenAI company to IPO (Euronext Growth Paris: ALTAI, 2024).
@@ -140,11 +140,11 @@ Contributions are welcome. To add or update an entry:
 4. Keep descriptions factual and concise — no marketing language.
 5. Open a pull request explaining why the entry belongs here.
 
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting.
+Please read [contributing.md](contributing.md) before submitting.
 
 ---
 
-*This list reflects a September 2026 snapshot of a fast-moving ecosystem. Roles, valuations, and product names change — verify before citing. Maintained by [Alexandre Darmon](https://www.alexdarmon.net).*
+*This list reflects a December 2026 snapshot of a fast-moving ecosystem. Roles, valuations, and product names change — verify before citing. Maintained by [Alexandre Darmon](https://www.alexdarmon.net).*
 
 ## License
 
