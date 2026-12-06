@@ -69,6 +69,7 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 - [Gladia](https://www.gladia.io) — Founded 2022. Real-time speech-to-text and audio-intelligence API for developers and voice agents. $16M Series A led by XAnge (2024).
 - [Remanence](https://remanencelabs.ai) — Founded 2026 by former H Company researchers who led post-training of the Holo models. Turns AI agent execution traces into reinforcement-learning environments to post-train open-weight models that customers own. $30M seed co-led by EQT Ventures and FirstMark (2026).
 - [Photoroom](https://photoroom.com) — Founded 2019 (Y Combinator). GenAI image editing for e-commerce; profitable, with tens of millions of users.
+[Quelle IA choisir](https://quelle-ia-choisir.fr/) — Diagnostic en ligne qui recommande des outils d'IA selon l'activité, le budget mensuel et la sensibilité des données, avec registre des données, charte d'usage et plan de mise en place sur 30 jours.
 
 ### Health & Life Sciences
 
