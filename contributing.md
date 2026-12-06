@@ -31,10 +31,11 @@ Add an entry only if it **builds** AI in France. The test: *would someone trying
 Every entry follows the same one-line format:
 
 ```markdown
-- [Name](https://url.com) — One sentence describing what it does and why it matters.
+- [Name](https://url.com) — What it does. Why it matters (e.g. founding year, key funding, adoption).
 ```
 
 - **One line per entry.** No multi-paragraph descriptions.
+- **Keep it short.** Usually one to three sentences: what it builds, plus one or two key facts (founding year, funding round, notable models or adoption). Cut anything that doesn't help a reader place the entry.
 - **Factual, not promotional.** Write "enterprise AI agent platform," not "the revolutionary game-changing platform."
 - **Use the official URL** (homepage or main repo), not a blog post or news article.
 - **Alphabetical or significance order** within a section — match what's already there.
@@ -82,7 +83,7 @@ Before submitting, confirm:
 
 - [ ] The entry is in scope (it *builds* AI in France)
 - [ ] The link works and points to the official source
-- [ ] The description is one factual sentence
+- [ ] The description is short and factual (one line, usually one to three sentences)
 - [ ] It's in the right section, with no duplicate
 - [ ] The format matches `[Name](url) — description`
 
