@@ -82,7 +82,7 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 - [Rivercell](https://rivercell.ai) - Founded 2025 by Yann Fleureau (co-founder of Cardiologs). Builds an AI virtual cell that predicts how human cells respond to drugs and genetic perturbations, trained on data from its own Paris wet lab. $25M seed led by HV Capital (2026).
 - [Waiv](https://www.wearewaiv.com) - Spun out of Owkin in 2026 (formerly Owkin Dx). AI diagnostic tests that read digital pathology slides for precision oncology. $33M led by OTB Ventures and Alpha Intelligence Capital (2026).
 - [Raidium](https://www.raidium.eu) - Founded 2022. Foundation models for radiology (Curia, with open weights on Hugging Face) and an AI-native imaging platform. €16M seed co-led by Newfund and Kurma Partners (2024).
-- [WhiteLab Genomics](https://www.whitelabgx.com) - Founded 2019. AI platform for designing genomic medicines (gene-therapy payloads and delivery vectors). $26M Series B led by AVP (2026).
+- [WhiteLab Genomics](https://whitelabgx.com) - Founded 2019. AI platform for designing genomic medicines (gene-therapy payloads and delivery vectors). $26M Series B led by AVP (2026).
 - [Volta Medical](https://www.volta-medical.com) - Founded 2016 in Marseille. AI software that guides catheter ablation for atrial fibrillation (FDA-cleared, CE-marked), validated in the randomized TAILORED-AF trial (Nature Medicine). €70M+ raised.
 - [DentalMonitoring](https://dental-monitoring.com) - Founded 2014. AI remote orthodontic monitoring from smartphone scans (FDA De Novo-authorized), used by 13,000+ practices. ~$100M raised (2026).
 - [Vocca](https://vocca.ai) - Founded 2024. Voice AI agents that answer, triage, and book patient calls for medical practices; 1M+ patient conversations a month. $20M Series A led by Norrsken VC (2026).
@@ -163,7 +163,7 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 - [Matthieu Rouif](https://www.crunchbase.com/person/matthieu-rouif) - Co-founder & CEO, Photoroom. Ex-GoPro.
 - [Jean-Charles Samuelian-Werve](https://alan.com/en/about/leadership-team) - Co-founder & CEO, Alan; non-operating co-founder and board member, Mistral AI.
 - [Thomas Clozel](https://www.weforum.org/people/thomas-clozel) - Co-founder & CEO, Owkin. Former clinical hematologist.
-- [Fanny Jaulin](https://convention.bio.org/speakers/fanny-jaulin) - Co-founder & CEO, Orakl Oncology. Inserm research director at Gustave Roussy; pairs tumour organoids with AI.
+- [Fanny Jaulin](https://slush.org/program/fanny-jaulin) - Co-founder & CEO, Orakl Oncology. Inserm research director at Gustave Roussy; pairs tumour organoids with AI.
 - [Sixte de Vauplane](https://www.animaj.com/about-us) - Co-founder & CEO, Animaj.
 - [Hadrien Canter](https://press.airstreet.com/p/hadrien-canter-alta-ares) - Co-founder & CEO, Alta Ares. AI-guided air-defence interceptors.
 
@@ -181,7 +181,7 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 - [Julien Mairal](https://thoth.inrialpes.fr/people/mairal) - Senior researcher, Inria Grenoble; head of the Thoth team. Optimization and sparse coding.
 - [Benoît Sagot](https://www.college-de-france.fr/fr/chaire/benoit-sagot-informatique-et-sciences-numeriques-chaire-annuelle/biography) - Research director, Inria; head of the ALMAnaCH NLP team. Co-creator of CamemBERT.
 - [Gaël Varoquaux](https://gael-varoquaux.info) - Inria research director; co-founder of scikit-learn and Chief Science Officer of Probabl.
-- [Claire Monteleoni](https://project.inria.fr/arches/people/) - Research director, Inria Paris; co-leads the ARCHES team. Climate informatics pioneer; Choose France Chair in AI.
+- [Claire Monteleoni](https://www.inria.fr/fr/arches) - Research director, Inria Paris; co-leads the ARCHES team. Climate informatics pioneer; Choose France Chair in AI.
 - [Jean-Rémi King](https://kingjr.github.io) - CNRS researcher (ENS-PSL) on secondment to Meta FAIR Paris, where he leads the Brain & AI team. Decoding language from non-invasive brain recordings.
 - [Emmanuel Dupoux](https://cognition.ens.fr/en/member/630/emmanuel-dupoux) - Professor, EHESS/ENS, and researcher at Meta FAIR. Speech and language learning inspired by infant development.
 

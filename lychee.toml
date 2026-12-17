@@ -11,4 +11,6 @@ exclude = [
   '^https?://([a-z]{2,3}\.)?(www\.)?linkedin\.com',
   '^https?://(www\.)?(x|twitter)\.com',
   '^https?://(www\.)?crunchbase\.com',
+  '^https?://ai\.meta\.com',
+  '^https?://(www\.)?cnrs\.fr',
 ]
