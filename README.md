@@ -163,7 +163,7 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 - [Matthieu Rouif](https://www.crunchbase.com/person/matthieu-rouif) - Co-founder & CEO, Photoroom. Ex-GoPro.
 - [Jean-Charles Samuelian-Werve](https://alan.com/en/about/leadership-team) - Co-founder & CEO, Alan; non-operating co-founder and board member, Mistral AI.
 - [Thomas Clozel](https://www.weforum.org/people/thomas-clozel) - Co-founder & CEO, Owkin. Former clinical hematologist.
-- [Fanny Jaulin](https://slush.org/program/fanny-jaulin) - Co-founder & CEO, Orakl Oncology. Inserm research director at Gustave Roussy; pairs tumour organoids with AI.
+- [Fanny Jaulin](https://www.universite-paris-saclay.fr/en/news/fanny-jaulin-cellular-architecture-bedside-patients) - Co-founder & CEO, Orakl Oncology. Inserm research director at Gustave Roussy; pairs tumour organoids with AI.
 - [Sixte de Vauplane](https://www.animaj.com/about-us) - Co-founder & CEO, Animaj.
 - [Hadrien Canter](https://press.airstreet.com/p/hadrien-canter-alta-ares) - Co-founder & CEO, Alta Ares. AI-guided air-defence interceptors.
 
