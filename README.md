@@ -1,8 +1,8 @@
 # Awesome French AI [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated map of the French artificial intelligence ecosystem — labs, models, tools, startups, research, and the people building it.
+> The artificial intelligence ecosystem of France, from frontier labs and open-weight models to startups, research institutes, compute and the people building them.
 >
-> *Une cartographie de l'écosystème de l'intelligence artificielle française.*
+> *L'écosystème de l'intelligence artificielle en France, des laboratoires de pointe aux startups, à la recherche et aux personnes qui le font avancer.*
 
 France has become Europe's largest AI startup ecosystem — 1,100+ AI startups according to the [France Digitale × Sopra Steria 2026 mapping](https://francedigitale.org/publications/mapping-startups-ia-2026) — with frontier labs shipping open-weight models, and a research tradition that trained a large share of the field's current leaders. This list maps that ecosystem for builders, researchers, and anyone trying to understand who's who.
 
@@ -197,6 +197,6 @@ Contributions are welcome. To add or update an entry:
 
 Please read [contributing.md](contributing.md) before submitting.
 
----
+## Footnotes
 
-*This list reflects a December 2026 snapshot of a fast-moving ecosystem. Roles, valuations, and product names change — verify before citing. Maintained by [Alexandre Darmon](https://www.alexdarmon.net).*
+*This list reflects a December 2026 snapshot of a fast-moving ecosystem. ...*
