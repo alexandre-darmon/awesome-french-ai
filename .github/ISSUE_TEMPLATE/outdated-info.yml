@@ -1,0 +1,26 @@
+name: Report outdated or wrong information
+description: An entry has changed (acquisition, new round, rename, broken link, new role).
+title: "Update: "
+labels: [update]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry
+      description: The name as it appears on the list.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change
+      description: What is wrong now and what it should say instead.
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links that confirm the new information.
+    validations:
+      required: true

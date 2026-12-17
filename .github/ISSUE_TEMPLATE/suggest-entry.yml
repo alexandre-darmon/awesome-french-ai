@@ -1,0 +1,70 @@
+name: Suggest an entry
+description: Propose a company, lab, project, community or person for the list.
+title: "Add: "
+labels: [suggestion]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion. The list covers actors that **build** AI in France. Please read [contributing.md](https://github.com/alexandre-darmon/awesome-french-ai/blob/main/contributing.md) first.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official website
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - Labs & Frontier Models
+        - Open-Source Models & Libraries
+        - Enterprise AI & Developer Tools
+        - Health & Life Sciences
+        - Vertical AI
+        - Research & Academia
+        - Infrastructure & Compute
+        - Investors
+        - Communities & Events
+        - Founders & Executives
+        - Researchers
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs
+      description: What it builds, where it is based in France, and why it matters (founding year, funding, adoption, notable models or papers).
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links to independent coverage or official announcements backing the facts above.
+    validations:
+      required: true
+  - type: input
+    id: entry
+    attributes:
+      label: Proposed entry (optional)
+      placeholder: "- [Name](https://url) - What it does. Key fact."
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: It builds AI and has a real presence in France.
+          required: true
+        - label: It is not already on the list.
+          required: true
+        - label: I am not paid to promote it, or I have disclosed my affiliation above.
+          required: true

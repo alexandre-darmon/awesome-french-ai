@@ -31,7 +31,7 @@ Add an entry only if it **builds** AI in France. The test: *would someone trying
 Every entry follows the same one-line format:
 
 ```markdown
-- [Name](https://url.com) — What it does. Why it matters (e.g. founding year, key funding, adoption).
+- [Name](https://url.com) - What it does. Why it matters (e.g. founding year, key funding, adoption).
 ```
 
 - **One line per entry.** No multi-paragraph descriptions.
@@ -85,7 +85,7 @@ Before submitting, confirm:
 - [ ] The link works and points to the official source
 - [ ] The description is short and factual (one line, usually one to three sentences)
 - [ ] It's in the right section, with no duplicate
-- [ ] The format matches `[Name](url) — description`
+- [ ] The format matches `[Name](url) - Description.`
 
 ## Editing or removing entries
 
