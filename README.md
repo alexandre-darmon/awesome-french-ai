@@ -59,6 +59,7 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 ### Enterprise AI & Developer Tools
 
 - [Dust](https://dust.tt) — Founded 2022. Platform to build and govern enterprise AI agents connected to internal data and multiple LLMs. $40M Series B co-led by Sequoia and Abstract (2026).
+- [Prisme.ai](https://www.prisme.ai) — Founded 2016 near Toulouse. Sovereign, open-source platform for building, deploying and governing AI agents; powers Bouygues Telecom's internal AI Studio (450+ agents), with clients including Orange, Air Liquide, Crédit Agricole and EDF.
 - [Adaptive ML](https://www.adaptive-ml.com) — Founded 2023 by the team behind the Falcon open LLMs (ex-LightOn, Hugging Face). Reinforcement-learning platform to tune and operate open models for enterprise use. Paris and New York. Acquired by Datadog in June 2026; now part of Datadog AI Research.
 - [Linkup](https://www.linkup.so) — Founded 2024. Web search API built for LLMs and AI agents, with licensed publisher content. $10M seed led by Gradient (2026).
 - [Giskard](https://www.giskard.ai) — Founded 2021. Testing, red-teaming, and evaluation platform for LLM agents, including the open-source [giskard-oss](https://github.com/Giskard-AI/giskard-oss) library (Apache 2.0) for detecting hallucinations, prompt injection, and bias in LLMs, RAG systems, and agents. Created the Phare benchmark with Google DeepMind as research partner.
