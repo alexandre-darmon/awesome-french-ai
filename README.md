@@ -82,8 +82,11 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 - [Rivercell](https://rivercell.ai) - Founded 2025 by Yann Fleureau (co-founder of Cardiologs). Builds an AI virtual cell that predicts how human cells respond to drugs and genetic perturbations, trained on data from its own Paris wet lab. $25M seed led by HV Capital (2026).
 - [Waiv](https://www.wearewaiv.com) - Spun out of Owkin in 2026 (formerly Owkin Dx). AI diagnostic tests that read digital pathology slides for precision oncology. $33M led by OTB Ventures and Alpha Intelligence Capital (2026).
 - [Raidium](https://www.raidium.eu) - Founded 2022. Foundation models for radiology (Curia, with open weights on Hugging Face) and an AI-native imaging platform. €16M seed co-led by Newfund and Kurma Partners (2024).
+- [Therapixel](https://www.therapixel.com) - Founded 2013 in Nice. MammoScreen, FDA-cleared AI that helps radiologists read 2D and 3D mammograms. €15M Series B (2022).
+- [Median Technologies](https://mediantechnologies.com) - Founded 2002 in Sophia Antipolis, listed on Euronext. eyonis AI software for early cancer detection on medical imaging; eyonis LCS for lung cancer screening received FDA clearance and CE marking in 2026. €50M capital increase (2026).
 - [WhiteLab Genomics](https://whitelabgx.com) - Founded 2019. AI platform for designing genomic medicines (gene-therapy payloads and delivery vectors). $26M Series B led by AVP (2026).
 - [Volta Medical](https://www.volta-medical.com) - Founded 2016 in Marseille. AI software that guides catheter ablation for atrial fibrillation (FDA-cleared, CE-marked), validated in the randomized TAILORED-AF trial (Nature Medicine). €70M+ raised.
+- [Diabeloop](https://www.diabeloop.com) - Founded 2015 in Grenoble as a CEA-Leti spin-off. Self-learning automated insulin delivery algorithms for type 1 diabetes; DBLG2 received FDA clearance in 2025. About $140M raised in total.
 - [DentalMonitoring](https://dental-monitoring.com) - Founded 2014. AI remote orthodontic monitoring from smartphone scans (FDA De Novo-authorized), used by 13,000+ practices. ~$100M raised (2026).
 - [Vocca](https://vocca.ai) - Founded 2024. Voice AI agents that answer, triage, and book patient calls for medical practices; 1M+ patient conversations a month. $20M Series A led by Norrsken VC (2026).
 - [Parallel](https://beparallel.com) - Founded 2024 (YC). AI agents that operate hospital software like a human to automate administrative work such as medical coding. $20M Series A led by Index Ventures (2026).
@@ -101,6 +104,9 @@ France has become Europe's largest AI startup ecosystem — 1,100+ AI startups a
 - [Akur8](https://www.akur8.com) - Founded 2018. Transparent machine-learning platform for insurance pricing and reserving. $120M Series C co-led by One Peak and Partners Group (2024).
 - [Wandercraft](https://www.wandercraft.eu) - Founded 2012. AI-controlled self-balancing exoskeletons and Calvin, an industrial humanoid robot developed with Renault. $75M Series D (2025).
 - [Inbolt](https://www.inbolt.com) - Founded 2019. Real-time AI 3D-vision guidance that lets industrial robots adapt to moving or misplaced parts; integrated with Universal Robots and FANUC. ~$34M raised in total, most recently $12.5M led by Shift4Good (2026).
+- [Pollen Robotics](https://www.pollen-robotics.com) - Founded 2016 in Bordeaux. Open-source robots for embodied-AI research, including the Reachy 2 humanoid and the Reachy Mini desktop robot (about 3,000 units shipped by end of 2025). Acquired by Hugging Face in April 2025.
+- [EasyMile](https://easymile.com) - Founded 2014 in Toulouse. Driverless software for autonomous shuttles and baggage tractors, with Level 4 operations at Toulouse-Blagnac airport. €55M raised in 2021; acquired by Alvest Group in 2026 and merged into TLD Robotics.
+- [Donecle](https://www.donecle.com) - Founded 2015 in Toulouse. Autonomous drones with AI-based damage detection for aircraft visual inspection, accepted in Airbus and Boeing maintenance procedures. €10M round led by IRDI and SWEN Capital Partners (2026).
 
 ## Research & Academia
 
